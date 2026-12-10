@@ -179,8 +179,8 @@ def build():
     index = (
         '<!doctype html><html lang="ko"><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
-        f"<title>LGNS 한국어 회의록 자료실</title><style>{SITE_STYLE}</style>"
-        "<main><header><h1>LGNS 한국어 회의록 자료실</h1>"
+        f"<title>AWAKE 텐센트 회의 번역 자료실</title><style>{SITE_STYLE}</style>"
+        "<main><header><h1>AWAKE 텐센트 회의 번역 자료실</h1>"
         "<p>회의 날짜를 확인하고 한국어 전문을 PDF로 내려받으세요.</p></header>"
         + "".join(rows) + "</main></html>"
     )
