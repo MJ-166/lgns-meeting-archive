@@ -34,11 +34,13 @@ def add(source, day, key, entries):
 def build():
     catalog = ROOT/'catalog.json'
     entries = json.loads(catalog.read_text()) if catalog.exists() else {}
+        entries.pop('LGNS-615', None)
+    (ROOT / 'pdfs' / '2026-12-10-LGNS-615.pdf').unlink(missing_ok=True)
     if len(sys.argv)==4:
         add(Path(sys.argv[1]), date.fromisoformat(sys.argv[2]), sys.argv[3], entries)
     else:
         for file in sorted(Path(sys.argv[1]).glob('*/*.html')):
-            if re.fullmatch(r'LGNS-\d+',file.stem):
+                        if file.stem != 'LGNS-615' and re.fullmatch(r'LGNS-\d+',file.stem):
                 day = date.fromisoformat(file.parent.name).isoformat()
                 digest = hashlib.sha256(file.read_bytes()).hexdigest()
                 if entries.get(file.stem, {}).get('source_hash') != digest:
