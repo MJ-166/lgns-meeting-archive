@@ -12,7 +12,7 @@ from weasyprint import HTML
 DOCS = Path(__file__).resolve().parent / "docs"
 PDFS = DOCS / "pdfs"
 CATALOG = DOCS / "catalog.json"
-EXCLUDED = {"LGNS-615"}
+EXCLUDED = {"LGNS-615", "LGNS-617"}
 
 PDF_STYLE = """
 @page {
