@@ -1,13 +1,20 @@
 {
   "LGNS-616": {
-    "title": "LGNS 아침 회의 한국어 전문",
+    "title": "12月10日共识早会   峰哥",
     "day": "2026-12-10",
-    "file": "2026-12-10-LGNS-616.pdf"
+    "file": "2026-12-10-LGNS-616.pdf",
+    "source_hash": "2766cbc346d92853fb74415d2bcca18ab8386ab6fed90f75073204b3e8787544"
   },
   "LGNS-615-reviewed": {
     "title": "오전 6시 30분 고에너지 아침 회의 · 위제와 메이쯔",
     "day": "2026-12-10",
     "file": "2026-12-10-LGNS-615-reviewed.pdf",
     "source_hash": "f8deba394ed49b1a8af6bd19f39f0bb697b522a41835f4da4c28cc9eaf5d5ef4"
+  },
+  "LGNS-617": {
+    "title": "12月10日高能晚会   淇萱   运佳   沐宸",
+    "day": "2026-12-10",
+    "file": "2026-12-10-LGNS-617.pdf",
+    "source_hash": "6720780ccec90044a2df196eb718f66c8527ce137295e1354924012d685d50c8"
   }
 }
